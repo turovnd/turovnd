@@ -1,27 +1,40 @@
-# Nikolai Turov
+# Nikolai Turov · Senior Product Engineer
 
-I'm a lead full-stack engineer based in Sofia. I build software for people who operate physical devices and make decisions from large volumes of data.
+I work with founders and product teams to decide what to build first. I write the software, get it into users’ hands, and use what we learn to decide what comes next.
 
-I built a firmware release tool for a fleet of robots. Operators could see what was running on each device and roll back a release. Rollout time fell from two hours to one.
+## Selected work
 
-In market analytics, I designed the pipeline that ingested events from multiple feeds and made posts searchable by topic. Earlier, I led a team of 17 engineers building construction software and owned its technical roadmap.
+**BIMDATA · From prototype to customer pilots**
 
-[Professional experience on Toptal](https://www.toptal.com/developers/resume/nikolay-turov)
+I joined BIMDATA as its first engineer and built the first version of its construction software in two months. One decision I made was to postpone advanced scheduling while the rules for dependencies between tasks were still unclear. That gave us time to finish a workflow pilot customers could use from start to finish: assign work to a building element, record progress, and produce a report. I later became CTO, hired engineers, and led the team through customer pilots.
 
-## Two projects you can try
+**Probotics · Making it easier to replace a machine**
 
-### Support Desk
+When a leased machine needed replacing, a technician had to copy its database by hand. I proposed using the cloud to carry its saved data over to the replacement. I built the synchronization on both the device and the cloud, so a machine could keep recording changes offline and send them once its connection returned. That feature shipped.
 
-A customer asks whether their records will be deleted after exactly two years. What can a support agent safely promise? Open the auditor's ticket, prepare a reply and inspect the help articles. The agent can edit the draft and approve the wording that goes into the ticket history.
-
-[Open Support Desk](https://turovnd-support-desk.vercel.app) · [Source code](https://github.com/turovnd/ai-workflow-workbench) · [How approval and retries work](https://github.com/turovnd/ai-workflow-workbench/blob/main/docs/architecture.md)
-
-### Feedback Desk
-
-A customer says weekly exports work, monthly exports fail, and merging the files by hand costs half an hour. Use **Try an example** to see how much of that distinction survives an AI summary. You can edit the message, run the analysis and check each quote against the original.
-
-[Open Feedback Desk](https://turovnd-feedback-desk.vercel.app) · [Source code](https://github.com/turovnd/realtime-data-workbench) · [What the model got wrong](https://github.com/turovnd/realtime-data-workbench/blob/main/docs/ai-evaluation.md)
+## Two demos you can try
 
 Both demos open without registration and use synthetic customer messages.
 
-[LinkedIn](https://linkedin.com/in/turovnd) · [Telegram](https://t.me/turovnd)
+**Support Desk** helps a support agent prepare and review a reply. Try the ticket where an auditor wants a two-year data retention guarantee. The help articles contain no approved retention period. Read the AI draft, decide what you can promise the customer, then edit and approve the wording that goes into the ticket history.
+
+[Open Support Desk](https://turovnd-support-desk.vercel.app) · [Explore the code](https://github.com/turovnd/ai-workflow-workbench)
+
+**Feedback Desk** helps a product team turn a long customer message into a short takeaway they can check. Choose **Try an example** for a customer whose weekly exports work but monthly exports fail. Merging the weekly files costs them half an hour. Run the analysis and check whether the summary keeps that distinction. Each supporting quote comes from the original message.
+
+[Open Feedback Desk](https://turovnd-feedback-desk.vercel.app) · [Explore the code](https://github.com/turovnd/realtime-data-workbench) · [See where the model got it wrong](https://github.com/turovnd/realtime-data-workbench/blob/main/docs/ai-evaluation.md)
+
+## Core stack
+
+TypeScript · React · Node.js · Python · PostgreSQL
+
+## GitHub activity
+
+![Nikolai’s GitHub activity](https://github-stats-extended.vercel.app/api?username=turovnd&theme=vue&hide_border=true&hide_title=true&include_all_commits=false&count_private=true)
+![Languages in Nikolai’s repositories](https://github-stats-extended.vercel.app/api/top-langs/?username=turovnd&theme=vue&hide_border=true&hide=php&layout=compact)
+
+## Get in touch
+
+[![LinkedIn](./assets/linkedin.svg)](https://www.linkedin.com/in/turovnd) [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white)](https://t.me/turovnd)
+
+<a href="https://www.toptal.com/developers/resume/nikolay-turov#qa58j0"><img src="./assets/toptal-badge.png" width="180" alt="Top 3% Talent, vetted by Toptal. Hire Nikolai on Toptal."></a>

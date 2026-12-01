@@ -2,7 +2,9 @@
 
 I'm a lead full-stack engineer based in Sofia. I build software for people who operate physical devices and make decisions from large volumes of data.
 
-On a robotics platform, I built the tools operators use to monitor a fleet, roll out firmware and roll back a release. On a market analytics platform, I worked on the path from incoming events to searchable, classified posts. Earlier, I led a team of 17 engineers building construction software and owned its technical roadmap.
+I built a firmware release tool for a fleet of robots. Operators could see what was running on each device and roll back a release. Rollout time fell from two hours to one.
+
+In market analytics, I designed the pipeline that ingested events from multiple feeds and made posts searchable by topic. Earlier, I led a team of 17 engineers building construction software and owned its technical roadmap.
 
 [Professional experience on Toptal](https://www.toptal.com/developers/resume/nikolay-turov)
 

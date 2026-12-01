@@ -1,20 +1,40 @@
-# 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/turovnd) 
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0.svg?logo=telegram&logoColor=white)](https://t.me/turovnd) 
+# Nikolai Turov · Senior Product Engineer
 
-# 💻 Tech Stack:
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) &emsp; ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) &emsp; 
- ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)  ![React](https://img.shields.io/badge/-ReactJs-61DAFB?style=for-the-badge&logo=react%20query&logoColor=white)
+I work with founders and product teams to decide what to build first. I write the software, get it into users’ hands, and use what we learn to decide what comes next.
 
----
+## Selected work
 
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![KAFKA](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
+**BIMDATA · From prototype to customer pilots**
 
-![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![TanStack](https://img.shields.io/badge/TanStack-222222?style=for-the-badge&logo=TanStack&logoColor=ECE8D1) ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-black?style=for-the-badge&logo=tailwindcss) ![Zustand](https://img.shields.io/badge/Zustand-000000?style=for-the-badge&logo=react) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+I joined BIMDATA as its first engineer and built the first version of its construction software in two months. One decision I made was to postpone advanced scheduling while the rules for dependencies between tasks were still unclear. That gave us time to finish a workflow pilot customers could use from start to finish: assign work to a building element, record progress, and produce a report. I later became CTO, hired engineers, and led the team through customer pilots.
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) 
- 
+**Probotics · Making it easier to replace a machine**
 
-# 📊 GitHub Stats:
-![](https://github-stats-extended.vercel.app/api?username=turovnd&theme=dark&hide_border=true&hide_title=true&include_all_commits=false&count_private=true&theme=vue)
-![](https://github-stats-extended.vercel.app/api/top-langs/?username=turovnd&theme=dark&hide_border=true&hide=php&hide_title=true&include_all_commits=false&count_private=true&layout=compact&theme=vue)
+When a leased machine needed replacing, a technician had to copy its database by hand. I proposed using the cloud to carry its saved data over to the replacement. I built the synchronization on both the device and the cloud, so a machine could keep recording changes offline and send them once its connection returned. That feature shipped.
+
+## Two demos you can try
+
+Both demos open without registration and use synthetic customer messages.
+
+**Support Desk** helps a support agent prepare and review a reply. Try the ticket where an auditor wants a two-year data retention guarantee. The help articles contain no approved retention period. Read the AI draft, decide what you can promise the customer, then edit and approve the wording that goes into the ticket history.
+
+[Open Support Desk](https://turovnd-support-desk.vercel.app) · [Explore the code](https://github.com/turovnd/ai-workflow-workbench)
+
+**Feedback Desk** helps a product team turn a long customer message into a short takeaway they can check. Choose **Try an example** for a customer whose weekly exports work but monthly exports fail. Merging the weekly files costs them half an hour. Run the analysis and check whether the summary keeps that distinction. Each supporting quote comes from the original message.
+
+[Open Feedback Desk](https://turovnd-feedback-desk.vercel.app) · [Explore the code](https://github.com/turovnd/realtime-data-workbench) · [See where the model got it wrong](https://github.com/turovnd/realtime-data-workbench/blob/main/docs/ai-evaluation.md)
+
+## Core stack
+
+TypeScript · React · Node.js · Python · PostgreSQL
+
+## GitHub activity
+
+![Nikolai’s GitHub activity](https://github-stats-extended.vercel.app/api?username=turovnd&theme=vue&hide_border=true&hide_title=true&include_all_commits=false&count_private=true)
+![Languages in Nikolai’s repositories](https://github-stats-extended.vercel.app/api/top-langs/?username=turovnd&theme=vue&hide_border=true&hide=php&layout=compact)
+
+## Get in touch
+
+[![LinkedIn](./assets/linkedin.svg)](https://www.linkedin.com/in/turovnd) [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white)](https://t.me/turovnd)
+
+<a href="https://www.toptal.com/developers/resume/nikolay-turov#qa58j0"><img src="./assets/toptal-badge.png" width="180" alt="Top 3% Talent, vetted by Toptal. Hire Nikolai on Toptal."></a>
